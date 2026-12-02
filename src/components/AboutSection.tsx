@@ -51,9 +51,9 @@ export const AboutSection: React.FC = () => {
             <Sparkles className="h-3.5 w-3.5" />
             <span>Precision Canvas Engine</span>
           </div>
-          <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            About Image Merger Pro
-          </h2>
+          <h1 className="mt-4 font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+            Image Merger Pro — Free Online Image Combiner &amp; Collage Studio
+          </h1>
           <p className="mx-auto mt-3 max-w-2xl text-base text-muted">
             The free, private, and client-side photo stitching studio designed for creators,
             designers, developers, and everyday users who need clean composite graphics without
